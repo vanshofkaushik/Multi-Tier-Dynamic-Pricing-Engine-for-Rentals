@@ -1,0 +1,7 @@
+node_modules/
+**/node_modules/
+frontend-react/dist/
+frontend-react/.env
+backend/.env
+.DS_Store
+.env
