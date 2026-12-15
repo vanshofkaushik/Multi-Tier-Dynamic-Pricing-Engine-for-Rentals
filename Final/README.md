@@ -13,7 +13,7 @@ Legacy HTML pages, vanilla JavaScript frontend modules, CSS files, static demo p
 ## Requirements
 
 - Node.js 20+
-- MongoDB Atlas or a local MongoDB instance
+- MongoDB Atlas or a local MongoDB instance.
 
 ## Configure the backend
 
