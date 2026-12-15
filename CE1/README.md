@@ -10,7 +10,7 @@ Traditional vacation and short-term rental management relies on static, manual r
 1. **Lost Revenue during High Demand:** Undercharging during peak holiday seasons, weekends, and high-occupancy periods.
 2. **Vacant Inventory during Low Demand:** Overpricing during low-season or midweek periods, causing listings to sit unoccupied.
 3. **Lack of Transparency in Algorithmic Pricing:** Black-box AI pricing systems adjust rates without human-readable explanations or owner consent, eroding host trust.
-4. **Data Fragmentation:** Lack of integrated booking management, occupancy tracking, price audit trails, and revenue analytics in one unified platform.
+4. **Data Fragmentation:** Lack of integrated booking management, occupancy tracking, price audit trails, and revenue analytics in one unified platform..
 
 ---
 
