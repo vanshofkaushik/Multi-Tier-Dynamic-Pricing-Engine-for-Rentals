@@ -164,3 +164,4 @@ Dyanmic Rent Final/
 - **Machine Learning Pricing:** Predictive time-series forecasting (Prophet / XGBoost) trained on historical local market comps.
 - **Automated Notifications:** Webhook-driven transactional email and SMS booking updates.
 - **Competitor Intelligence:** Real-time external market scraping APIs for localized rate benchmarking.
+--
